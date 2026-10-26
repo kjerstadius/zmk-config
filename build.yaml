@@ -13,29 +13,29 @@
 #
 ---
 include:
-  - board: nice_nano_v2
+  - board: nice_nano@2.0.0//zmk
     shield: kyria_left
     cmake-args: "-DCONFIG_ZMK_KEYBOARD_NAME='\"Kyria #1\"'"
     artifact-name: kyria_left-nice_nano_v2
-  - board: nice_nano_v2
+  - board: nice_nano@2.0.0//zmk
     shield: kyria_right
     cmake-args: "-DCONFIG_ZMK_KEYBOARD_NAME='\"Kyria #1\"'"
     artifact-name: kyria_right-nice_nano_v2
-  - board: nice_nano_v2
+  - board: nice_nano@2.0.0//zmk
     shield: kyria_left
     cmake-args: "-DCONFIG_ZMK_KEYBOARD_NAME='\"Kyria #2\"'
                  -DCONFIG_ZMK_RGB_UNDERGLOW=n"
     artifact-name: kyria_left-nice_nano_v2-no_underglow
-  - board: nice_nano_v2
+  - board: nice_nano@2.0.0//zmk
     shield: kyria_right
     cmake-args: "-DCONFIG_ZMK_KEYBOARD_NAME='\"Kyria #2\"'
                  -DCONFIG_ZMK_RGB_UNDERGLOW=n"
     artifact-name: kyria_right-nice_nano_v2-no_underglow
-  - board: seeeduino_xiao_ble
+  - board: xiao_ble//zmk
     shield: totem_left
     cmake-args: "-DCONFIG_ZMK_KEYBOARD_NAME='\"Totem #1\"'"
     artifact-name: totem_left_xiao_ble
-  - board: seeeduino_xiao_ble
+  - board: xiao_ble//zmk
     shield: totem_right
     cmake-args: "-DCONFIG_ZMK_KEYBOARD_NAME='\"Totem #1\"'"
     artifact-name: totem_right_xiao_ble
