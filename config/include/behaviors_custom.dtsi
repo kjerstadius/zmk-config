@@ -79,7 +79,7 @@
             tapping-term-ms = <250>;
             quick-tap-ms = <175>;
             bindings = <&kp>, <&kp>;
-            hold-trigger-key-positions = <CORE_KEY_POS_RIGHT_SIDE CORE_KEY_POS(LEFT, 3, 2) CORE_KEY_POS(LEFT, 3, 3) CORE_KEY_POS(LEFT, 3, 4)>;
+            hold-trigger-key-positions = <CORE_KEY_POS_RIGHT_SIDE CORE_KEY_POS(LEFT, 3, 0) CORE_KEY_POS(LEFT, 3, 1) CORE_KEY_POS(LEFT, 3, 2)>;
             hold-trigger-on-release;
         };
 
