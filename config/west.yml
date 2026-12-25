@@ -4,6 +4,8 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: urob
       url-base: https://github.com/urob
+    - name: bildermankawasaki
+      url-base: https://github.com/bildermankawasaki
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -11,6 +13,9 @@ manifest:
       import: app/west.yml
     - name: zmk-adaptive-key
       remote: urob
+      revision: main
+    - name: zmk-keyboard-totem
+      remote: bildermankawasaki
       revision: main
   self:
     path: config
